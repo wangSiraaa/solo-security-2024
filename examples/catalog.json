@@ -1,0 +1,12 @@
+{
+  "revision": "sample-2",
+  "settings": {
+    "caption_mode": {"owner": "desk", "kind": "text", "default": "plain"},
+    "show_owner": {"owner": "records", "kind": "boolean", "default": false},
+    "keep_days": {"owner": "custody", "kind": "integer", "default": 5}
+  },
+  "stages": {
+    "practice": {"caption_mode": "compact", "keep_days": 2},
+    "showroom": {}
+  }
+}
