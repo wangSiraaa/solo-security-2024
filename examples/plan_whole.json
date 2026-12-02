@@ -1,0 +1,13 @@
+{
+  "case_id": "CASE-JIA",
+  "owner": "buyer-jia",
+  "service": "whole_batch",
+  "pieces": ["P1", "P2", "P3"],
+  "note": "preserve original packing relationship as one whole-group authentication",
+  "plan": {
+    "case_id": "CASE-JIA",
+    "sealings": [
+      {"container": "CT-1", "seal": "WS-01", "loose": ["P1", "P2", "P3"]}
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "CASE-YI",
+  "owner": "buyer-yi",
+  "service": "single_initial",
+  "pieces": ["P1", "P2", "P3"],
+  "note": "yi needs one inner box removable mid-shift; the other two owners keep their own initial-seal proofs",
+  "plan": {
+    "case_id": "CASE-YI",
+    "sealings": [
+      {"container": "BX-1", "seal": "WS-01", "pieces": ["P1"]},
+      {"container": "BX-2", "seal": "WS-02", "pieces": ["P2"]}
+    ]
+  }
+}

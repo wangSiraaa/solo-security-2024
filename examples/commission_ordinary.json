@@ -1,0 +1,7 @@
+{
+  "case_id": "CASE-ORD-01",
+  "owner": "buyer-ding",
+  "service": "ordinary_proof",
+  "pieces": ["P1"],
+  "note": "ordinary single-piece proof order"
+}

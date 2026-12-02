@@ -1,0 +1,17 @@
+{
+  "room_id": "sample-hall-A",
+  "seal_budget": 2,
+  "available_seals": ["WS-01", "WS-02", "WS-03", "WS-04", "WS-05"],
+  "pieces": [
+    {"code": "P1", "kind": "plastic_demo", "owner": "buyer-jia"},
+    {"code": "P2", "kind": "plastic_demo", "owner": "buyer-yi"},
+    {"code": "P3", "kind": "plastic_demo", "owner": "buyer-bing"}
+  ],
+  "containers": {
+    "BX-1": "box",
+    "BX-2": "box",
+    "BX-3": "box",
+    "CT-1": "carton",
+    "CT-2": "carton"
+  }
+}
